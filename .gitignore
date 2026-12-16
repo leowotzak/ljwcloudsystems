@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+.terraform.tfstate.lock.info
+backend.hcl
+
+# Personal notes
+plan.md
+
+# macOS
+.DS_Store
